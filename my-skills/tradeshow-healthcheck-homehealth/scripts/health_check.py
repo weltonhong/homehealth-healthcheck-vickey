@@ -663,7 +663,8 @@ def check_seo_per_bucket(business, website, buckets, own_cids=(), state="", list
             "organic_error": match.get("organic_error"),
             "organic_maybe": match.get("organic_maybe"),
             "top_3": top_3,
-            "above": [] if match.get("organic_error") or match.get("organic_maybe") else above,
+            # Nobody is named above them off a list that is not proven to be Google's real one (measured, SWAPPED RESULTS).
+            "above": above if match.get("list_confirmed") and not (match.get("organic_error") or match.get("organic_maybe")) else [],
             "ads": raw_ads,
             "local_pack": match.get("local_pack") or {
                 "rank": None, "in_3_pack": False, "top_3": []
