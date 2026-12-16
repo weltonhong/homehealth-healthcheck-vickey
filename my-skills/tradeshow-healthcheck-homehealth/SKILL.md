@@ -21,8 +21,8 @@ allowed-tools: Bash, Read, Write, AskUserQuestion
 > "From your office: couldn't check (no confirmed address)" once. Bullets say who Google shows, never what a family then
 > does. The map grade counts both points. The example output further down predates this.
 > **Ads (Welton 2026-10-22, later):** one ungraded line from Google's Ads Transparency Center for their website's
-> domain (US, last 30 days; scripts/ads_records.py): "Google's ad records show no ads for their website in the last
-> 30 days." or "... show ads ..."; "Couldn't tell" for a website shared with other locations (franchises);
+> domain (US, last 30 days; scripts/ads_records.py): "Google's ad records show ads for their website in the last
+> 30 days."; an empty record prints "Couldn't confirm whether they run Google ads", never "no ads" (Welton 2026-12-16); "Couldn't tell" for a website shared with other locations (franchises);
 > "Couldn't check" when the read fails. Ads pointing at another domain are invisible to it.
 
 # TRADESHOW HEALTH CHECK - HOME HEALTH
